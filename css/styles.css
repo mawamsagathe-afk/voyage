@@ -1,0 +1,221 @@
+body 
+{
+    font-family: poppins;
+}
+header 
+{
+    height: 20vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-inline: 5%;
+}
+.logo h1 
+{
+    font-size: 50px;
+}
+.logo h1 span 
+{
+    color: orange;
+}
+.title 
+{
+    width: 50%;
+}
+.title ul 
+{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 20px;
+    text-transform: uppercase;
+
+}
+.title ul 
+{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 20px;
+    text-transform: uppercase;
+    list-style: none;
+}
+.title ul  li a
+{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+#section1 
+{
+    height: 80vh;
+    border: 1px solid black;
+    background: url('../images/main.jpg');
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+#section1 h1 
+{
+    text-transform: uppercase;
+    font-size: 50px;
+    font-weight: normal;
+    margin-bottom: 0;
+}
+#section1 .second-title 
+{
+    font-weight: bold;
+    margin-top: 0;
+}
+#section1 a 
+{
+    background-color: orange;
+    padding-inline: 2%;
+    padding-block: 1%;
+    margin-top: 5%;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+
+}
+#section1 a:hover 
+{
+    background-color: aqua;
+    color: black;
+}
+#section2  div h2
+{
+    text-align: center;
+    text-transform: uppercase;
+    margin-top: 0;
+}
+#section2 div p 
+{
+    text-align: center;
+    width: 70%;
+    font-weight: normal;
+}
+#section3
+{
+    background-color: rgb(213, 213, 213);
+    height: 50vh;
+    display: flex;
+    justify-content: space-around;
+    align-self: center;
+    padding-block: 2%;
+    padding-inline: 3%;
+    gap: 2%;
+}
+#section3 .taxi
+{
+    border: 1px solid yellow;
+    height: 100%;
+    width: 50%;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.taxi 
+{
+    background: url('');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.plage 
+{
+  background: url('');
+    background-size: cover;
+    background-repeat: no-repeat;  
+}
+  div .overlay 
+{
+    width: 40%;
+    background-color: aliceblue;
+    opacity: 0.9;
+    height: 100%;
+    border-radius: 10px 0 0 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-inline: 2%;
+
+}
+.overlay h2 
+{
+    font-size: 30px;
+    text-transform: lowercase;
+    text-align: center;
+}
+.overlay p 
+{
+    text-align: center;
+}
+.overlay a 
+{
+    margin-top: 5%;
+    text-decoration: none;
+    color: wheat;
+    background-color: orange;
+    padding-block: 5%;
+    padding-inline: 20%;
+    font-size: 20px;
+    border-radius: 5px;
+}
+.overlay a:hover 
+{
+    margin-top: 5%;
+    text-decoration: none;
+    color: wheat;
+    background-color: blue;
+    padding-block: 5%;
+    padding-inline: 20%;
+    font-size: 20px;
+    border-radius: 5px;
+}
+#setion4 
+{
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#section4 h1 
+{
+    text-transform: uppercase;
+    border-bottom: 1px solid black;
+    border-color: aqua;
+    text-align: center;
+    padding-bottom: 1%;
+    width: 30%;
+}
+#section4 p 
+{
+  width: 50%;
+  text-align: center;
+}
+
+form 
+{
+    display: flex;
+    justify-content: center;
+    gap: 2%;
+    width: 100%;
+}
+label 
+{
+    font-size: 24px;
+}
+input 
+{
+    font-size: 30px;
+}
+input[type="ssubmit"] 
+{
+    background-color: aqua;
+    border: none;
+    color: whitesmoke;
+}
